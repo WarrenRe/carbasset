@@ -2,7 +2,7 @@
   "meta": {
     "project": "Carbon 2185 Live App",
     "repository": "WarrenRe/carbasset",
-    "generated_at": "2026-11-29T00:17:24.602971+00:00",
+    "generated_at": "2026-11-29T00:41:31.367998+00:00",
     "counts": {
       "Locations": 14,
       "Weapons": 30,
@@ -9497,7 +9497,7 @@
         },
         "portrait_filename": "pc-portrait-aegis-07-vanguard.png",
         "2d_image_url": "https://raw.githubusercontent.com/WarrenRe/carbasset/main/assets/characters/portraits/pc-portrait-aegis-07-vanguard.png",
-        "image_status": "PLACEHOLDER",
+        "image_status": "READY",
         "2d_midjourney_prompt": "Cyberpunk character portrait of Aegis-07 \"Vanguard\", Synth Daimyo, A tall, broad-shouldered synth sporting a matte-charcoal industrial chassis accented by clean hazard-orange striping. Its face is a smooth, featureless polished visor that pulses with an amber optical array whenever voice synthesizers engage. It wears a high-collared, heavy tactical trench coat stripped of corporate insignias, maintaining a rigid, parade-ground military stance at all times., dramatic neon rim lighting, sharp graphic novel concept art, isolated on solid chroma green background --ar 3:4 --v 6.1",
         "action_in_element_prompt": "Cyberpunk graphic novel art, Aegis-07 Vanguard commanding a defense line in a hazard-striped tactical coat, discharging a heavy pistol and brandishing an electrified stun baton, rain-swept Downtown plaza, glowing amber visor display cutting through thick smoke and blue electrical arcs, commanding low-angle wide shot --ar 3:4 --v 6.1",
         "flavor_line": "I write the protocols now.",
